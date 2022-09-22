@@ -13,6 +13,7 @@
     "Jwt": "your-token-here-not-less-than-16-character"
   }
 ```
+**Program.cs**
 ```
 //mobile chat service
 builder.Services.AddMobileChatServices(builder.Configuration);
