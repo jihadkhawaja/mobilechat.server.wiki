@@ -18,6 +18,9 @@
 ```
 **Program.cs**
 ```
+using jihadkhawaja.mobilechat.server.Hubs;
+```
+```
 //mobile chat service
 builder.Services.AddMobileChatServices(builder.Configuration);
 
