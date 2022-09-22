@@ -1,0 +1,27 @@
+# Documentation
+
+## Requirements
+- **dotnet 6.0 or above**
+
+## Usage
+**appsettings.json**
+```
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassword;Database=mobilechatdb;"
+  },
+  "Secrets": {
+    "Jwt": "your-token-here-not-less-than-16-character"
+  }
+```
+```
+//mobile chat service
+builder.Services.AddMobileChatServices(builder.Configuration);
+
+...
+
+app.UseAuthentication();
+app.UseAuthorization();
+
+//hubs
+app.MapHub<ChatHub>("/chathub");
+```
