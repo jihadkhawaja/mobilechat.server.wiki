@@ -3,7 +3,7 @@
 ## Requirements
 - **dotnet 6.0 or above**
 - **ASP.NET and web development** workload
-- [PostgreSQL (Npgsql)](https://www.postgresql.org/) or your preferred database engine, more will be supported soon! (Required)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported soon! (Required)
 - [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optional)
 
 ## Usage
