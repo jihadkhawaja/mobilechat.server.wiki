@@ -32,3 +32,7 @@ app.UseAuthorization();
 //hubs
 app.MapHub<ChatHub>("/chathub");
 ```
+Open **Package Manager Console** (Ctrl+`)
+```
+Add-Migration addedmobilechat
+```
