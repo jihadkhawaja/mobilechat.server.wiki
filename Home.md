@@ -30,8 +30,6 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.UseMobileChatServices(false);
-
-app.Run();
 ```
 Open **Package Manager Console** (Ctrl+`)
 ```
