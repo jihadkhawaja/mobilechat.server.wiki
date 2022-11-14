@@ -29,8 +29,9 @@ builder.Services.AddMobileChatServices(builder.Configuration);
 app.UseAuthentication();
 app.UseAuthorization();
 
-//hubs
-app.MapHub<ChatHub>("/chathub");
+app.UseMobileChatServices(false);
+
+app.Run();
 ```
 Open **Package Manager Console** (Ctrl+`)
 ```
