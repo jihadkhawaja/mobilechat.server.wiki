@@ -13,7 +13,7 @@
     "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassword;Database=mobilechatdb;"
   },
   "Secrets": {
-    "Jwt": "your-token-here-not-less-than-16-character"
+    "Jwt": "your-secret-key-here-not-less-than-16-character"
   }
 ```
 **Program.cs**
