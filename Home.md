@@ -29,6 +29,7 @@ builder.Services.AddMobileChatServices(builder.Configuration);
 app.UseAuthentication();
 app.UseAuthorization();
 
+//set to true to use JWT authentication
 app.UseMobileChatServices(false);
 ```
 Open **Package Manager Console** (Ctrl+`)
