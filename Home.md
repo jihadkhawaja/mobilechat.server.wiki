@@ -34,6 +34,6 @@ app.UseMobileChatServices(false);
 ```
 Open **Package Manager Console** (Ctrl+`)
 ```
-//add database migration
+//add database migration (optional)
 Add-Migration init
 ```
