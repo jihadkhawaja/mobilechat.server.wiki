@@ -34,5 +34,5 @@ app.UseMobileChatServices(false);
 ```
 Open **Package Manager Console** (Ctrl+`)
 ```
-Add-Migration addedmobilechat
+Add-Migration init
 ```
