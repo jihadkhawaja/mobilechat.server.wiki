@@ -26,9 +26,9 @@ builder.Services.AddMobileChatServices(builder.Configuration);
 
 ...
 
-app.UseAuthentication();
-app.UseAuthorization();
+app.UseCors("CorsPolicy");
 
+// add it after cors or before app.Run();
 //set to true to use JWT authentication
 app.UseMobileChatServices(false);
 ```
