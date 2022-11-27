@@ -8,6 +8,8 @@
 
 ## Usage
 **appsettings.json**
+
+If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddMobileChatServices(...).
 ```
   "ConnectionStrings": {
     "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassword;Database=mobilechatdb;"
