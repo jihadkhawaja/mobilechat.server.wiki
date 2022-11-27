@@ -3,7 +3,7 @@
 ## Requirements
 - **dotnet 6.0 or above**
 - **ASP.NET and web development** workload
-- [PostgreSQL (Npgsql)](https://www.postgresql.org/) Or [Sql Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Required)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/) Or [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Required)
 - [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
 
 ## Usage
