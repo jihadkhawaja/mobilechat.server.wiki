@@ -37,3 +37,7 @@ Open **Package Manager Console** (Ctrl+`)
 //add database migration
 Add-Migration init
 ```
+Or CLI
+```
+dotnet ef migrations add init
+```
