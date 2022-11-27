@@ -24,7 +24,9 @@ using jihadkhawaja.mobilechat.server.Hubs;
 //mobile chat service
 //change Postgres to SqlServer if you're using MSSQL
 //change Program to your main server application execution class (Program or Startup class)
-builder.Services.AddMobileChatServices(builder.Configuration, ServiceCollectionEx.DatabaseEnum.Postgres, typeof(Program));
+builder.Services.AddMobileChatServices(builder.Configuration,
+ ServiceCollectionEx.DatabaseEnum.Postgres,
+ typeof(Program));
 
 ...
 
