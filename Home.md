@@ -3,8 +3,8 @@
 ## Requirements
 - **dotnet 6.0 or above**
 - **ASP.NET and web development** workload
-- [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported soon (Required)
-- [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optional)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/) Or [Sql Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Required)
+- [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
 
 ## Usage
 **appsettings.json**
