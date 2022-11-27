@@ -45,3 +45,11 @@ Or CLI
 ```
 dotnet ef migrations add init
 ```
+Updating the database is automated from the code but you can do it manually
+```
+Update-Database
+```
+Or CLI
+```
+dotnet ef database update
+```
