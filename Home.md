@@ -26,12 +26,13 @@ using jihadkhawaja.mobilechat.server.Hubs;
 //mobile chat service
 //change Postgres to SqlServer if you're using MSSQL
 //change Program to your main server application execution class (Program or Startup class)
-//set to true to use JWT authentication
+//set auto migration to true to use auto database migration
+//set JWT authentication to true to allow only authenticated and authorized users
 builder.Services.AddMobileChatServices(
     builder.Configuration, 
     typeof(Program), 
     ServiceCollectionEx.DatabaseEnum.Postgres,
-    false, true
+    false, false
     );
 
 ...
