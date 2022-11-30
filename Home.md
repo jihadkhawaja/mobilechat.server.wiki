@@ -26,17 +26,20 @@ using jihadkhawaja.mobilechat.server.Hubs;
 //mobile chat service
 //change Postgres to SqlServer if you're using MSSQL
 //change Program to your main server application execution class (Program or Startup class)
-builder.Services.AddMobileChatServices(builder.Configuration,
- ServiceCollectionEx.DatabaseEnum.Postgres,
- typeof(Program));
+//set to true to use JWT authentication
+builder.Services.AddMobileChatServices(
+    builder.Configuration, 
+    typeof(Program), 
+    ServiceCollectionEx.DatabaseEnum.Postgres,
+    false, true
+    );
 
 ...
 
 app.UseCors("CorsPolicy");
 
 //add it after cors or before app.Run();
-//set to true to use JWT authentication
-app.UseMobileChatServices(false);
+app.UseMobileChatServices();
 ```
 Open **Package Manager Console** (Ctrl+`)
 ```
