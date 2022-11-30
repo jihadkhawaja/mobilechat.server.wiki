@@ -51,7 +51,7 @@ Or CLI
 ```
 dotnet ef migrations add init
 ```
-Updating the database is automated from the code but you can do it manually
+Updating the database can be automated by setting autoMigrateDatabase param to true or you can do it manually using
 ```
 Update-Database
 ```
