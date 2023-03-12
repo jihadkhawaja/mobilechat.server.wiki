@@ -18,6 +18,16 @@ If you're using Sql Server your appropriate connection strings and select SqlSer
     "Jwt": "your-secret-key-here-not-less-than-16-character"
   }
 ```
+You can use multiple connection string and use "ChatDefaultConnection" when you AddMobileChatServices for example
+```
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassword;Database=yourdbname;",
+    "ChatDefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassword;Database=mobilechatdb;"
+  },
+  "Secrets": {
+    "Jwt": "your-secret-key-here-not-less-than-16-character"
+  }
+```
 **Program.cs**
 ```
 using jihadkhawaja.mobilechat.server.Hubs;
@@ -32,7 +42,7 @@ Mobile chat service
 - Set auto migration to true to use auto database migration
 - Set JWT authentication to true to allow only authenticated and authorized users
 - Make sure you have your secrets in the appsettings json file.
-- Set your connection string (by default is "DefaultConnection")
+- Set your connection string for example "ChatDefaultConnection" (by default is "DefaultConnection")
 
 */
 builder.Services.AddMobileChatServices(
