@@ -57,6 +57,7 @@ Add-Migration init
 ```
 //in case of multiple data context use
 Add-Migration init -context DataContext
+
 //make sure your previous DataContext is named differently
 ```
 Or CLI
