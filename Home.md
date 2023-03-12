@@ -54,6 +54,10 @@ Open **Package Manager Console** (Ctrl+`)
 //add database migration
 Add-Migration init
 ```
+```
+////in case of multiple data context use (make sure your previous one is named differently
+Add-Migration init -context DataContext
+```
 Or CLI
 ```
 dotnet ef migrations add init
