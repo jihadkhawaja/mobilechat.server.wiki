@@ -55,8 +55,9 @@ Open **Package Manager Console** (Ctrl+`)
 Add-Migration init
 ```
 ```
-//in case of multiple data context use (make sure your previous one is named differently)
+//in case of multiple data context use
 Add-Migration init -context DataContext
+//make sure your previous DataContext is named differently
 ```
 Or CLI
 ```
