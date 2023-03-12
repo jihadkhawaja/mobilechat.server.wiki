@@ -32,13 +32,14 @@ Mobile chat service
 - Set auto migration to true to use auto database migration
 - Set JWT authentication to true to allow only authenticated and authorized users
 - Make sure you have your secrets in the appsettings json file.
+- Set your connection string (by default is "DefaultConnection")
 
 */
 builder.Services.AddMobileChatServices(
     builder.Configuration, 
     typeof(Program), 
     ServiceCollectionEx.DatabaseEnum.Postgres,
-    false, false
+    false, false, "DefaultConnection"
     );
 
 ...
